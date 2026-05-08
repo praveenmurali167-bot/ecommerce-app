@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Simple E-Commerce Store</h1>
+
+<div class="products">
+
+  <div class="card">
+    <h2>Shoes</h2>
+    <p>₹999</p>
+    <button onclick="addToCart('Shoes',999)">
+      Add to Cart
+    </button>
+  </div>
+
+  <div class="card">
+    <h2>Watch</h2>
+    <p>₹1499</p>
+    <button onclick="addToCart('Watch',1499)">
+      Add to Cart
+    </button>
+  </div>
+
+  <div class="card">
+    <h2>Headphones</h2>
+    <p>₹1999</p>
+    <button onclick="addToCart('Headphones',1999)">
+      Add to Cart
+    </button>
+  </div>
+
+</div>
+
+<div class="cart">
+  <h2>Cart</h2>
+  <ul id="cartItems"></ul>
+  <h3 id="total">Total: ₹0</h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
